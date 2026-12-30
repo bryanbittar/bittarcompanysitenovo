@@ -3,17 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Bittar Agência | Gestão de tráfego pago</title>
-  <meta name="description" content="Gestão de tráfego pago no Meta Ads e Google Ads para empresas de qualquer segmento. Público certo, otimização semanal e relatório claro." />
+  <title>Bittar Agência | Tráfego pago, sites e captação de vídeo</title>
+  <meta name="description" content="Tráfego pago, criação de sites e captação de vídeo para empresas de qualquer segmento. Peça um diagnóstico grátis." />
   <meta name="theme-color" content="#04070F" />
-  <meta property="og:title" content="Bittar Agência — Gestão de tráfego pago" />
+  <meta property="og:title" content="Bittar Agência | Tráfego pago, sites e captação de vídeo" />
   <meta property="og:description" content="Anúncios que trazem cliente, não curioso." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://bittarcompany.vercel.app/" />
-  <meta property="og:image" content="https://bittarcompany.vercel.app/assets/images/logo.jpg" />
+  <meta property="og:url" content="https://bittaragencia.vercel.app/" />
+  <meta property="og:image" content="https://bittaragencia.vercel.app/assets/images/compartilhar.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta property="og:locale" content="pt_BR" />
-  <link rel="canonical" href="https://bittarcompany.vercel.app/" />
-  <link rel="icon" href="assets/images/logo.jpg" type="image/jpeg" />
+  <link rel="canonical" href="https://bittaragencia.vercel.app/" />
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/images/icone-180.png" />
   <script>
     if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("js");
     // Se a animação não carregar em 4s, mostra tudo
@@ -33,11 +37,13 @@
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "Bittar Agência",
-    "url": "https://bittarcompany.vercel.app/",
-    "logo": "https://bittarcompany.vercel.app/assets/images/logo.jpg",
-    "description": "Gestão de tráfego pago no Meta Ads e Google Ads.",
+    "url": "https://bittaragencia.vercel.app/",
+    "logo": "https://bittaragencia.vercel.app/assets/images/logo.jpg",
+    "description": "Tráfego pago no Meta Ads e Google Ads, criação de sites e captação de vídeo.",
+    "telephone": "+55 67 98160-2001",
+    "email": "bittaragencia@gmail.com",
     "areaServed": "BR",
-    "sameAs": ["https://www.instagram.com/bittar.company/"],
+    "sameAs": ["https://www.instagram.com/bittar.agencia/", "https://www.facebook.com/profile.php?id=61591967803395"],
     "address": { "@type": "PostalAddress", "addressLocality": "Campo Grande", "addressRegion": "MS", "addressCountry": "BR" }
   }
   </script>
@@ -48,10 +54,11 @@
   <!-- ============ HEADER ============ -->
   <header class="nav" id="topo">
     <a href="#topo" class="brand" aria-label="Bittar Agência — início">
-      <img class="brand__mark" src="assets/images/logo.jpg" alt="" width="36" height="36" />
+      <img class="brand__mark" src="assets/images/logo.svg" alt="" width="36" height="36" />
       <span class="brand__name">BITTAR<em>agência</em></span>
     </a>
     <nav class="nav__links" aria-label="Seções">
+      <a href="#servicos">Serviços</a>
       <a href="#metodo">Como funciona</a>
       <a href="#incluso">O que está incluso</a>
       <a href="#faq">Dúvidas</a>
@@ -66,7 +73,7 @@
       <div class="hero__grid" aria-hidden="true"></div>
       <div class="hero__copy">
         <p class="tag" data-reveal>
-          <span class="dot"></span> Gestão de tráfego pago
+          <span class="dot"></span> Tráfego pago · Sites · Captação de vídeo
         </p>
         <h1 class="hero__title">
           <span class="line"><span>Anúncios que</span></span>
@@ -75,7 +82,7 @@
         </h1>
         <p class="hero__sub" data-reveal>
           Cuidamos das campanhas da sua empresa no <strong>Meta Ads e no Google Ads</strong>:
-          público certo, anúncios testados e ajuste toda semana para vender mais gastando menos por cliente.
+          público certo, anúncios testados e ajuste toda semana. E, se faltar, criamos o <strong>site</strong> e captamos o <strong>vídeo</strong>.
         </p>
         <div class="hero__actions" data-reveal>
           <a href="#diagnostico" class="btn btn--signal" data-cta="hero">Quero um diagnóstico grátis
@@ -86,6 +93,10 @@
       </div>
 
       <!-- Painel simulado de campanhas -->
+      <div class="hero__panel">
+      <img class="hero__coin hero__coin--a" src="assets/images/moeda-1.webp" alt="" width="110" height="109" />
+      <img class="hero__coin hero__coin--b" src="assets/images/moeda-2.webp" alt="" width="100" height="73" />
+      <img class="hero__target" src="assets/images/servico-trafego.webp" alt="" width="190" height="166" />
       <div class="feed" aria-label="Exemplo ilustrativo de painel de campanhas" data-feed>
         <div class="feed__head">
           <span class="mono">CAMPANHAS · ATIVAS</span>
@@ -120,34 +131,65 @@
         </div>
         <p class="feed__note mono">* exemplo ilustrativo</p>
       </div>
+      </div>
     </section>
 
     <!-- ============ MARQUEE ============ -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
+        <span>Tráfego pago</span><i>✦</i>
+        <span>Sites</span><i>✦</i>
+        <span>Captação de vídeo</span><i>✦</i>
         <span>Meta Ads</span><i>✦</i>
         <span>Google Ads</span><i>✦</i>
-        <span>Público certo</span><i>✦</i>
-        <span>Remarketing</span><i>✦</i>
         <span>Otimização semanal</span><i>✦</i>
+        <span>Tráfego pago</span><i>✦</i>
+        <span>Sites</span><i>✦</i>
+        <span>Captação de vídeo</span><i>✦</i>
         <span>Meta Ads</span><i>✦</i>
         <span>Google Ads</span><i>✦</i>
-        <span>Público certo</span><i>✦</i>
-        <span>Remarketing</span><i>✦</i>
         <span>Otimização semanal</span><i>✦</i>
       </div>
     </div>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="serv section" id="servicos">
+      <div class="wrap">
+        <p class="eyebrow eyebrow--signal" data-reveal>Serviços</p>
+        <h2 class="h2 serv__title" data-reveal>Tudo para você <mark>vender mais.</mark></h2>
+        <div class="serv__grid">
+          <article class="serv__card" data-card>
+            <img src="assets/images/servico-trafego.webp" alt="" width="520" height="455" loading="lazy" />
+            <h3>Tráfego pago</h3>
+            <p>Anúncios no Google e no Meta para colocar sua empresa na frente de quem pode comprar.</p>
+            <a href="#incluso" class="link-arrow">Ver o que está incluso</a>
+          </article>
+          <article class="serv__card" data-card>
+            <img src="assets/images/servico-site.webp" alt="" width="520" height="444" loading="lazy" />
+            <h3>Sites</h3>
+            <p>Sites e landing pages que explicam o que você faz e levam o visitante até o contato.</p>
+            <a href="#diagnostico" class="link-arrow" data-cta="servico-site" data-servico="Site">Quero um site</a>
+          </article>
+          <article class="serv__card" data-card>
+            <img src="assets/images/servico-video.webp" alt="" width="520" height="474" loading="lazy" />
+            <h3>Captação de vídeo</h3>
+            <p>Gravamos sua empresa, seus produtos e sua equipe para usar nos anúncios e nas redes.</p>
+            <a href="#diagnostico" class="link-arrow" data-cta="servico-video" data-servico="Captação de vídeo">Quero gravar</a>
+          </article>
+        </div>
+      </div>
+    </section>
 
     <!-- ============ DOR ============ -->
     <section class="pain section paper">
       <div class="wrap">
         <p class="eyebrow" data-reveal>O problema</p>
-        <h2 class="h2" data-reveal>Impulsionar post <br />não é <span class="strike">tráfego pago</span>.</h2>
+        <h2 class="h2" data-reveal><span class="strike">Impulsionar post</span> <br />não é tráfego pago.</h2>
         <div class="pain__grid">
           <article class="pain__card" data-card>
             <span class="pain__n mono">01</span>
             <h3>Público errado</h3>
-            <p>O botão "impulsionar" mostra seu anúncio para quem curte e rola a tela, não para quem está pronto para comprar.</p>
+            <p>O botão "impulsionar" costuma mostrar seu anúncio para quem curte e rola a tela, não para quem está pronto para comprar.</p>
           </article>
           <article class="pain__card" data-card>
             <span class="pain__n mono">02</span>
@@ -198,8 +240,8 @@
     <!-- ============ INCLUSO ============ -->
     <section class="inc section paper" id="incluso">
       <div class="wrap">
-        <p class="eyebrow" data-reveal>O que está incluso</p>
-        <h2 class="h2" data-reveal>Só tráfego pago. Bem feito.</h2>
+        <p class="eyebrow" data-reveal>O que está incluso no tráfego pago</p>
+        <h2 class="h2" data-reveal>Tráfego pago bem feito.</h2>
 
         <div class="inc__grid">
           <article class="inc__card" data-card>
@@ -235,8 +277,8 @@
         </div>
 
         <p class="inc__note" data-reveal>
-          A verba dos anúncios é paga direto ao Meta e ao Google. Não fazemos gestão de redes sociais,
-          criação de sites nem atendimento dos contatos: o atendimento fica com a sua equipe.
+          A verba dos anúncios é paga direto ao Meta e ao Google. Sites e captação de vídeo são
+          contratados à parte. Não fazemos gestão de redes sociais nem atendimento dos contatos: o atendimento fica com a sua equipe.
         </p>
       </div>
     </section>
@@ -246,7 +288,7 @@
       <div class="wrap lead-form__wrap">
         <div class="lead-form__copy">
           <p class="eyebrow eyebrow--signal" data-reveal>Diagnóstico gratuito</p>
-          <h2 class="h2" data-reveal>Vamos olhar seus anúncios de graça.</h2>
+          <h2 class="h2" data-reveal>Descubra o que falta para vender mais.</h2>
           <ol class="steps">
             <li data-reveal>
               <span class="steps__n">1</span>
@@ -266,7 +308,7 @@
               <span class="steps__n">3</span>
               <div>
                 <h3>Receba a recomendação</h3>
-                <p>Verba sugerida, onde anunciar e o que anunciar primeiro.</p>
+                <p>O que fazer primeiro, onde anunciar e a verba sugerida.</p>
               </div>
             </li>
           </ol>
@@ -284,16 +326,16 @@
           </label>
           <label class="field">
             <span>Nome da empresa e cidade</span>
-            <input name="empresa" type="text" required placeholder="Ex.: Loja Exemplo — Belo Horizonte" />
+            <input name="empresa" type="text" required placeholder="Ex.: Loja Exemplo, Campo Grande" />
           </label>
 
           <fieldset class="field">
-            <legend>Tipo de negócio</legend>
-            <div class="pills">
-              <label><input type="radio" name="segmento" value="Comércio / loja" required /><span>Comércio</span></label>
-              <label><input type="radio" name="segmento" value="Prestação de serviços" /><span>Serviços</span></label>
-              <label><input type="radio" name="segmento" value="E-commerce" /><span>E-commerce</span></label>
-              <label><input type="radio" name="segmento" value="Outro" /><span>Outro</span></label>
+            <legend>Do que você precisa?</legend>
+            <div class="pills pills--2">
+              <label><input type="radio" name="servico" value="Tráfego pago" required /><span>Tráfego pago</span></label>
+              <label><input type="radio" name="servico" value="Site" /><span>Site</span></label>
+              <label><input type="radio" name="servico" value="Captação de vídeo" /><span>Captação de vídeo</span></label>
+              <label><input type="radio" name="servico" value="Ainda não sei" /><span>Ainda não sei</span></label>
             </div>
           </fieldset>
 
@@ -339,6 +381,10 @@
         </div>
         <div class="faq__list">
           <details data-card>
+            <summary>Vocês fazem só anúncios?</summary>
+            <p>Não. Também criamos sites e captamos vídeos. No diagnóstico, mostramos o que faz sentido para você resolver primeiro.</p>
+          </details>
+          <details data-card>
             <summary>Quanto preciso investir em anúncios?</summary>
             <p>Depende do seu segmento, da região e da sua meta de vendas. Sugerimos a verba no diagnóstico gratuito.</p>
           </details>
@@ -360,7 +406,7 @@
           </details>
           <details data-card>
             <summary>Atendem empresas de outras cidades?</summary>
-            <p>Sim. O trabalho é 100% online e atendemos empresas de todo o Brasil.</p>
+            <p>Sim. Tráfego pago e sites são feitos 100% online, para empresas de todo o Brasil. A captação de vídeo é presencial e combinada conforme a cidade.</p>
           </details>
         </div>
       </div>
@@ -381,12 +427,12 @@
   <footer class="footer">
     <div class="wrap footer__wrap">
       <a href="#topo" class="brand" aria-label="Bittar Agência">
-        <img class="brand__mark" src="assets/images/logo.jpg" alt="" width="36" height="36" />
+        <img class="brand__mark" src="assets/images/logo.svg" alt="" width="36" height="36" />
         <span class="brand__name">BITTAR<em>agência</em></span>
       </a>
       <ul class="footer__links" data-footer-links></ul>
       <p class="footer__legal">
-        © <span data-year></span> Bittar Agência · Gestão de tráfego pago · <span data-cfg="CIDADE"></span>
+        © <span data-year></span> Bittar Agência · Tráfego pago, sites e captação de vídeo · <span data-cfg="CIDADE"></span>
         <span data-cnpj-wrap hidden> · CNPJ <span data-cfg="CNPJ"></span></span>
         · <a href="politica-de-privacidade.html">Política de privacidade</a>
       </p>
