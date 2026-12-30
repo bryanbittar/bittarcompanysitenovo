@@ -9,11 +9,12 @@
  */
 window.SITE_CONFIG = {
   // WhatsApp que recebe os leads do formulário (somente números, com DDI 55 + DDD).
-  WHATSAPP_NUMBER: "5531975261830",
+  WHATSAPP_NUMBER: "5567981602001",
 
   // Contatos exibidos no rodapé (deixe "" para esconder)
-  EMAIL: "",
-  INSTAGRAM_URL: "https://www.instagram.com/bittar.company/",
+  EMAIL: "bittaragencia@gmail.com",
+  INSTAGRAM_URL: "https://www.instagram.com/bittar.agencia/",
+  FACEBOOK_URL: "https://www.facebook.com/profile.php?id=61591967803395",
   LINKEDIN_URL: "",
   CNPJ: "",
   CIDADE: "Campo Grande – MS",

@@ -25,7 +25,7 @@
   document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
   var links = document.querySelector("[data-footer-links]");
-  [["Instagram", cfg.INSTAGRAM_URL], ["LinkedIn", cfg.LINKEDIN_URL], ["E-mail", cfg.EMAIL && "mailto:" + cfg.EMAIL]]
+  [["Instagram", cfg.INSTAGRAM_URL], ["Facebook", cfg.FACEBOOK_URL], ["LinkedIn", cfg.LINKEDIN_URL], ["E-mail", cfg.EMAIL && "mailto:" + cfg.EMAIL]]
     .forEach(function (item) {
       if (!item[1]) return;
       var li = document.createElement("li");
@@ -42,7 +42,7 @@
   /* ---------- Formulário de diagnóstico ---------- */
   var form = document.getElementById("form-diagnostico");
   var progress = form.querySelector("[data-progress]");
-  var names = ["nome", "empresa", "segmento", "investimento", "whatsapp"];
+  var names = ["nome", "empresa", "servico", "investimento", "whatsapp"];
 
   function value(name) {
     var el = form.elements[name];
@@ -56,6 +56,14 @@
   }
   form.addEventListener("input", updateProgress);
   form.addEventListener("change", updateProgress);
+
+  // Botões da seção Serviços já deixam a opção marcada no formulário
+  document.querySelectorAll("[data-servico]").forEach(function (el) {
+    el.addEventListener("click", function () {
+      form.elements.servico.value = el.getAttribute("data-servico");
+      updateProgress();
+    });
+  });
 
   // Máscara simples de telefone BR
   form.elements.whatsapp.addEventListener("input", function (e) {
@@ -84,16 +92,16 @@
 
     var data = {
       nome: value("nome"), empresa: value("empresa"),
-      segmento: value("segmento"), investimento: value("investimento"), whatsapp: value("whatsapp"),
+      servico: value("servico"), investimento: value("investimento"), whatsapp: value("whatsapp"),
     };
 
     window.Tracking && Tracking.lead(data);
 
     var msg =
-      "Olá, Bittar Agência! Quero meu diagnóstico gratuito de tráfego pago.\n\n" +
+      "Olá, Bittar Agência! Quero meu diagnóstico gratuito.\n\n" +
       "Nome: " + data.nome + "\n" +
       "Empresa: " + data.empresa + "\n" +
-      "Tipo de negócio: " + data.segmento + "\n" +
+      "Preciso de: " + data.servico + "\n" +
       "Investimento em anúncios: " + data.investimento + "\n" +
       "WhatsApp: " + data.whatsapp;
 
@@ -161,12 +169,13 @@
     });
 
     // 4. Cartões: entram em cascata, alternando direção
-    var groups = [".pain__grid", ".inc__grid", ".faq__list"];
+    var groups = [".serv__grid", ".pain__grid", ".inc__grid", ".faq__list"];
     groups.forEach(function (sel, gi) {
       var group = document.querySelector(sel);
       if (!group) return;
       var cards = group.querySelectorAll("[data-card]");
       var from = [
+        { y: 80, scale: 0.94 },
         { y: 60 },
         { y: 80, scale: 0.94 },
         { x: -40 },
@@ -197,7 +206,7 @@
     // 7. Título final cresce ao entrar
     gsap.fromTo(".final__title", { scale: 0.85, opacity: 0.3 }, {
       scale: 1, opacity: 1, ease: "none",
-      scrollTrigger: { trigger: ".final", start: "top 90%", end: "top 30%", scrub: true },
+      scrollTrigger: { trigger: ".final", start: "top 90%", end: "top 60%", scrub: true },
     });
   });
 })();

@@ -77,7 +77,7 @@
       once("lead", function () {
         window.dataLayer.push({
           event: "lead_submit",
-          lead_segmento: data.segmento,
+          lead_servico: data.servico,
           lead_investimento: data.investimento,
         });
         if (window.fbq) window.fbq("track", "Lead", { content_name: "diagnostico" });
